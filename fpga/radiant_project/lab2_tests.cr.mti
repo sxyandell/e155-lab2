@@ -1,0 +1,36 @@
+C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter.sv
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+-- Compiling module counter
+
+Top level modules:
+	counter
+
+} {} {}} C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux_testbench.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux_testbench.sv
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+-- Compiling module mux_testbench
+
+Top level modules:
+	mux_testbench
+
+} {} {}} C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic_testbench.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic_testbench.sv
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+-- Compiling module led_logic_testbench
+
+Top level modules:
+	led_logic_testbench
+
+} {} {}} C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic.sv
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+-- Compiling module led_logic
+
+Top level modules:
+	led_logic
+
+} {} {}} C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy_testbench.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy_testbench.sv
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+-- Compiling module lab2_sy_testbench
+
+Top level modules:
+	lab2_sy_testbench
+
+} {} {}}

@@ -1,0 +1,1 @@
+C:/lscc/radiant/2024.2/questasim/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 393216 work.counter_testbench -quiet -auto_acc_if_foreign -work work +acc -L iCE40UP -Lf iCE40UP -allow_unnamed -o _opt1 -id 1-00be43e56f30-68c27937-2d0-6054 +__design_bin_path+C:/Users/syandell/Desktop/lab2/lab2_sy +__betafsm

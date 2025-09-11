@@ -1,0 +1,537 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt2
+R1
+R2
+R1
+R0
+R1
+R2
+R1
+R0
+R1
+Z3 !s12c _opt
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R3
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+!s11f MIXED_VERSIONS
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R3
+R1
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 dC:/Users/syandell/Desktop/lab2/lab2_sy
+T_opt
+!s110 1757544763
+VV4P<FdRFPnbZTN22Z69<e0
+04 18 4 work counter2_testbench fast 0
+=1-00be43eae9b7-68c2013b-22f-3950
+R1
+!s12f OEM100
+Z5 !s12b OEM100
+!s124 OEM10U2 
+Z6 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+Z7 tCvgOpt 0
+n@_opt
+OL;O;2024.3;79
+R4
+T_opt1
+!s110 1757575479
+VUfV?<`O3d>mPbnLQz?gjE0
+04 17 4 work counter_testbench fast 0
+=1-00be43e56f30-68c27937-2d0-6054
+R1
+Z8 !s12f OEM25U2 
+R5
+Z9 !s124 OEM100
+R6
+Z10 o-quiet -auto_acc_if_foreign -work work +acc -L iCE40UP -Lf iCE40UP
+R7
+n@_opt1
+Z11 OL;O;2024.2;79
+T_opt2
+!s110 1757572983
+VYP>6[oC_YZ:URW3BimU6l2
+04 19 4 work led_logic_testbench fast 0
+=2-00be43e56f30-68c26f77-250-3df8
+R1
+R8
+R5
+R9
+R6
+R10
+R7
+n@_opt2
+R11
+R4
+vcounter
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter.sv
+Z12 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z13 !s110 1757575468
+!i10b 1
+!s100 8HLM[A>?_hi=b_Qnhh<K11
+I2eEI3;21kM8M0=a_W[cZR1
+S1
+R4
+w1757575288
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter.sv
+!i122 825
+L0 7 22
+Z14 VDg1SIo80bB@j0V0VzS_@n1
+Z15 OL;L;2024.2;79
+r1
+!s85 0
+31
+Z16 !s108 1757575468.000000
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter.sv|
+!i113 0
+Z17 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R7
+vcounter2_testbench
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter2_testbench.sv
+R12
+R13
+!i10b 1
+!s100 ZD^eFa]`@igIMZ_:05N@c3
+IVlm=X79dzVT^Gf]UY`7I_1
+S1
+R4
+Z18 w1757568082
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter2_testbench.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter2_testbench.sv
+!i122 827
+L0 2 25
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter2_testbench.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter2_testbench.sv|
+!i113 0
+R17
+R7
+vcounter_tb
+Z19 2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter_testbench.sv
+R12
+!s110 1757499617
+!i10b 1
+!s100 J0LWY34Wd3ZB>?hDgino?1
+I`=fF=Y^NR@M[42bjU=adf2
+S1
+R4
+w1757499592
+Z20 8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter_testbench.sv
+Z21 FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter_testbench.sv
+!i122 91
+L0 1 31
+R14
+R15
+r1
+!s85 0
+31
+!s108 1757499617.000000
+Z22 !s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter_testbench.sv|
+Z23 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/counter_testbench.sv|
+!i113 0
+R17
+R7
+vcounter_testbench
+R19
+R12
+R13
+!i10b 1
+!s100 ob=ZYC6H@PJORlzG;[N9Q2
+I9_0;ZVcO4nDR^KcHBegPh3
+S1
+R4
+w1757575461
+R20
+R21
+!i122 826
+L0 24 39
+R14
+R15
+r1
+!s85 0
+31
+R16
+R22
+R23
+!i113 0
+R17
+R7
+vlab2_sy
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy.sv
+R12
+R13
+!i10b 1
+!s100 ?^RBUFZ<Djd=2e_BX<em^2
+ISoUTiT;iA?jcQ[kJ`G]o[3
+S1
+R4
+R18
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy.sv
+!i122 828
+L0 8 31
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy.sv|
+!i113 0
+R17
+R7
+vlab2_sy_testbench
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy_testbench.sv
+R12
+R13
+!i10b 1
+!s100 GAVP2=>j`@[WBoEc8bEOK2
+I<=0zOCSL<:8`fgTFFKChF0
+S1
+R4
+R18
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy_testbench.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy_testbench.sv
+!i122 829
+L0 3 53
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy_testbench.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/lab2_sy_testbench.sv|
+!i113 0
+R17
+R7
+vled_logic
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic.sv
+R12
+R13
+!i10b 1
+!s100 d6o;V@Tl;ei=EZ9]gL@zX0
+I=QS66N3ATbCd@EfcA6;R30
+S1
+R4
+R18
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic.sv
+!i122 830
+L0 8 7
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic.sv|
+!i113 0
+R17
+R7
+vled_logic_testbench
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic_testbench.sv
+R12
+R13
+!i10b 1
+!s100 OH]Yi:;l^XRdLd5?4VETH1
+IkS5hmg8b]2IJKNdYd;i>J1
+S1
+R4
+w1757572968
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic_testbench.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic_testbench.sv
+!i122 831
+L0 3 24
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic_testbench.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/led_logic_testbench.sv|
+!i113 0
+R17
+R7
+vmux
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux.sv
+R12
+R13
+!i10b 1
+!s100 F;`VeXTUjXL4T8]Lj@k6_1
+IPfZF:6Yf7WPMgJi>bgSH<2
+S1
+R4
+R18
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux.sv
+!i122 832
+L0 7 10
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux.sv|
+!i113 0
+R17
+R7
+vmux_testbench
+Z24 2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux_testbench.sv
+R12
+R13
+!i10b 1
+!s100 UBob=JO^[Y@Tfd>Ma?bjD0
+I>J`Lb9Q`MGPQH`iiR@a:M3
+S1
+R4
+w1757570187
+Z25 8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux_testbench.sv
+Z26 FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux_testbench.sv
+!i122 833
+L0 3 48
+R14
+R15
+r1
+!s85 0
+31
+R16
+Z27 !s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux_testbench.sv|
+Z28 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/mux_testbench.sv|
+!i113 0
+R17
+R7
+vseven_display
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display.sv
+R12
+R13
+!i10b 1
+!s100 V?eo=ad1l[=K=SgVUiYFW2
+I>A6]2ZJY4m`kd=Kk4A<l;3
+S1
+R4
+w1757570442
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display.sv
+!i122 834
+L0 11 26
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display.sv|
+!i113 0
+R17
+R7
+vseven_display_testbench
+2C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display_testbench.sv
+R12
+R13
+!i10b 1
+!s100 j@<RSY6ULXUM5mHlFZHM;1
+IHXj<B7z<zFcleQgdc<iXE3
+S1
+R4
+R18
+8C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display_testbench.sv
+FC:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display_testbench.sv
+!i122 835
+L0 2 40
+R14
+R15
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display_testbench.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/syandell/Desktop/lab2/lab2_sy/source/impl_1/seven_display_testbench.sv|
+!i113 0
+R17
+R7
+vtb_counter
+R19
+R12
+!s110 1757503462
+!i10b 1
+!s100 A=c9?M^D3k2IP]9P[KmkP1
+IX69<JjA?1@QDAQAdlchKP0
+S1
+R4
+w1757500783
+R20
+R21
+!i122 189
+L0 2 36
+R14
+R15
+r1
+!s85 0
+31
+!s108 1757503462.000000
+R22
+R23
+!i113 0
+R17
+R7
+vtb_mux
+R24
+R12
+!s110 1757496921
+!i10b 1
+!s100 bMTfN;iaEVQ3G1?<?n4^z3
+I27:^IzFQiXcATHFnmzZ>L3
+S1
+R4
+w1757496915
+R25
+R26
+!i122 7
+L0 3 55
+R14
+R15
+r1
+!s85 0
+31
+!s108 1757496921.000000
+R27
+R28
+!i113 0
+R17
+R7

@@ -1,0 +1,1 @@
+C:/lscc/radiant/2024.2/questasim/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 393216 work.led_logic_testbench(fast) -quiet -auto_acc_if_foreign -work work +acc -L iCE40UP -Lf iCE40UP -allow_unnamed -o _opt2 -id 2-00be43e56f30-68c26f77-250-3df8 +__design_bin_path+C:/Users/syandell/Desktop/lab2/lab2_sy +__betafsm
